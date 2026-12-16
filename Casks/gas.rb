@@ -1,6 +1,6 @@
 cask "gas" do
-  version "1.0.37"
-  sha256 "4d74d3d02e131ed820fa311e73666960e8ffd4862ea70757b2fb73989d94b91e"
+  version "1.0.38"
+  sha256 "8081e6e373455bd70c5fc2ec26c5f5ddf62f6d7c3ee9ca6558a4b0deb41ed97c"
 
   url "https://github.com/gilador/gas/releases/download/v#{version}/gas-#{version}.dmg"
   name "gas"
